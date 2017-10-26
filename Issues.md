@@ -3,6 +3,7 @@
 ## The defunct profile page
 The current use of the profile page is literally, for the lack of better words, _useless_. 
 ![](https://i.imgur.com/khE2CkB.jpg?1)
+
 The new profile page will contain a set of items for the user to interact with. It will show the bookings the user has made, statistics about the user and settings (where the log out function and others will be sitting)
 
 ## Other Issues
