@@ -1,5 +1,3 @@
-# Issues
-
 ## Inconvenient and awkward to find/ book a movie for a location
 
 ## The defunct profile page
